@@ -39,3 +39,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# raw logo source (generated asset, not needed in repo)
+assets/logo_source.png
